@@ -1,0 +1,15 @@
+﻿{
+    "build_estimate":  6,
+    "complexity_flags":  [
+                             "File Processing"
+                         ],
+    "action_required":  "proceed",
+    "grade":  "B",
+    "phase":  "pre",
+    "timestamp":  "\/Date(1775449997002)\/",
+    "suitable":  true,
+    "reasons":  [
+                    "Has: File Processing"
+                ],
+    "project_path":  "C:\\Users\\devpi\\.openclaw\\workspace\\overnight-factory\\2026-04-06\\PROB-007-ml-perf-dashboard"
+}
